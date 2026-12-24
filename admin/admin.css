@@ -335,3 +335,9 @@ form[data-form] .two,.gate-card form>*{width:100%}
 .main>.msg:not(:has(ul)){position:sticky;top:calc(var(--bar) + 10px);z-index:15}
 @media (max-width:899px){.main>.msg:not(:has(ul)){top:calc(var(--bar) + 68px)}}
 form[data-form=mail]>.f{width:min(100%,460px)}
+
+/* customers */
+.people li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1.6fr) auto auto auto auto;gap:8px 18px;align-items:center}
+.people li>*{min-width:0;overflow-wrap:anywhere}
+.people a{text-decoration:underline;text-underline-offset:4px}
+@media (max-width:759px){.people li{grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:14px 0}.people li>*{grid-column:1/-1;justify-self:start}.people li>b{grid-column:1}.people .tool{grid-row:1;grid-column:2}}
