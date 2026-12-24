@@ -305,3 +305,33 @@ form[data-form] .two,.gate-card form>*{width:100%}
 .gate-card h1{font-size:32px;line-height:1.2}
 .brand b{font-size:21px;line-height:1.1;font-weight:600}
 .f input[type=date]{width:auto;min-height:44px;padding:8px 13px;border:1.5px solid var(--sand-2);border-radius:var(--r-sm);background:#fff}
+
+/* alerts, the app and email */
+.big-step{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;padding-block:14px 0;border-top:1px solid var(--line)}
+.big-step>div>*+*{margin-top:8px}
+.big-step .num{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--dark);color:#fff;font-size:13px;line-height:1}
+.card h3{margin:0;font-size:14.5px;line-height:1.5}
+.good{display:flex;gap:8px;align-items:flex-start;color:var(--ok);font-weight:600}
+.good .ic{margin-top:2px}
+.devices li>span small{display:block;font-size:12px}
+.devices b{unicode-bidi:isolate}
+.alert-sample{display:flex;align-items:center;gap:12px;max-width:420px;padding:12px 14px;border-radius:14px;background:#fff;border:1px solid var(--line);box-shadow:0 14px 30px -22px rgba(43,45,57,.7)}
+.alert-sample img{border-radius:9px;flex:none}
+.alert-sample b{display:block;font-size:14px;line-height:1.5}
+.alert-sample p{font-size:13px;color:var(--muted)}
+.gate-card.offline{display:grid;justify-items:start;gap:10px}
+.gate-card.offline img{border-radius:16px}
+.gate-card.offline .btn{margin-block-start:8px}
+/* An installed app has no browser bars, so the panel keeps clear of a phone's own edges. */
+.bar{padding-top:max(10px,env(safe-area-inset-top));padding-inline:max(20px,env(safe-area-inset-left)) max(20px,env(safe-area-inset-right))}
+.main{padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+@media (max-width:899px){
+  .bar{padding-top:max(9px,env(safe-area-inset-top));padding-inline:max(14px,env(safe-area-inset-left)) max(14px,env(safe-area-inset-right))}
+  .main{padding-bottom:calc(70px + env(safe-area-inset-bottom))}
+}
+.form>h3{padding-block-start:4px}
+.devices{margin-block:0}
+/* An answer to a press stays in sight, even when the button is far down the page. */
+.main>.msg:not(:has(ul)){position:sticky;top:calc(var(--bar) + 10px);z-index:15}
+@media (max-width:899px){.main>.msg:not(:has(ul)){top:calc(var(--bar) + 68px)}}
+form[data-form=mail]>.f{width:min(100%,460px)}
