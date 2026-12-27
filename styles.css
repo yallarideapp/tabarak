@@ -629,3 +629,8 @@ select,.f input:not([type=checkbox],[type=radio]),.f textarea{width:100%;border:
 .plain li{padding-block:4px}
 .plain h2{font-size:26px;margin-block:20px 4px}
 .plain a{text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- photos are shown whole ----------
+   A photo from the shop is shown whole, never cut to fill: the rooms, the strips of posts, the showroom photos and the room behind the banner (Jafar, 27 Dec 2026). Never bring `object-fit: cover` back for a photo from the shop. */
+.frame img{object-fit:contain}
+.drop-room{object-fit:contain;object-position:50% 0}
